@@ -68,7 +68,8 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 ### Full wave bridge rectifier without filter
 
 *[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
-<img width="956" height="328" alt="WhatsApp Image 2026-12-05 at 9 35 08 PM" src="https://github.com/user-attachments/assets/83171568-c3f6-4b62-a276-823d459ec606" />
+<img width="1920" height="1080" alt="f r wo C" src="https://github.com/user-attachments/assets/b738805a-c186-475e-895c-41d377892238" />
+
 
 **Figure 3:** Full wave bridge rectifier without filter
 
